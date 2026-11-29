@@ -13,11 +13,10 @@ B.Tech student in AI & Data Science. Works bottom-up: C and Linux fundamentals, 
 
 ```console
 $ cat /etc/harish-release
-NAME="Harish K"
+NAME="HARISH K"
 ROLE="B.Tech student, Artificial Intelligence & Data Science (2025–2029)"
 HOST="Saveetha Engineering College (Autonomous), Chennai"
-ORIGIN="Tirunelveli, Tamil Nadu, India"
-COMMUNITIES="AWS Student Builder Group · TCS Campus Commune"
+COMMUNITIES="AWS Student Builder Group"
 FOCUS="operating systems · applied ML & computer vision · AWS · prompt engineering"
 ```
 
@@ -42,16 +41,6 @@ $ harish --stack
 └─────────┴───────────────────────────────────────────────────────────────────┘
 ```
 
-## Projects
-
-| Project | Stack | Notes |
-| --- | --- | --- |
-| Gesture-Controlled Media Display | TensorFlow.js · MediaPipe · JavaScript | Hand-gesture controls for a browser-based media display. |
-| [Image Handling & Pixel Transformations](https://github.com/HARISH777-CR7/Image-Handling-and-Pixel-Transformations-Using-OpenCV) | Python · OpenCV | Lab EXP 01: image handling and pixel-level transformations. |
-| [Prompt Engineering](https://github.com/HARISH777-CR7/PROMPT-ENGINEERING) | Generative AI · LLMs | LLM fundamentals report plus five prompts compared across ChatGPT, Gemini, Claude and Perplexity on accuracy, creativity, hallucination, reasoning, speed and engineering usefulness. |
-| FuelConsumption Analysis | Python · Google Colab | Scatter-plot exploration, linear regression and train/test evaluation. |
-| Ubuntu Server Hardening | Linux · konstruktoid/hardening · conduro | Workshop on hardening an Ubuntu server with open-source baselines. |
-| Qasr Mandhi Chennai | Web · freelance | Restaurant website built for a commercial client. |
 
 ## Credentials
 
@@ -60,10 +49,8 @@ $ harish --stack
 + AWS Certified Cloud Practitioner (CLF-C02)
 + AWS Academy Cloud Foundations
 + AI Ascend 2026 · Kyndryl × AWS
-+ MY Bharat · Ministry of Youth Affairs & Sports
 + Simplilearn SkillUP · Introduction to Prompt Engineering           2026-10-08
 + Simplilearn SkillUP · Java Programming for Beginners               2026-11-02
-  AWS Certified AI Practitioner (AIF-C01) · official practice exam   2026-09-24
 ```
 
 ## Telemetry
@@ -77,4 +64,3 @@ $ harish --stack
 
 LinkedIn: [linkedin.com/in/harish777-cr7](https://www.linkedin.com/in/harish777-cr7)
 
-<img src="assets/footer.svg" width="100%" alt="">
