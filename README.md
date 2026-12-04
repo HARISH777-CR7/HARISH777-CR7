@@ -53,12 +53,7 @@ $ harish --stack
 + Simplilearn SkillUP · Java Programming for Beginners               2026-11-02
 ```
 
-## Telemetry
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=HARISH777-CR7&amp;show_icons=true&amp;hide_rank=true&amp;custom_title=git%20stats&amp;bg_color=0d1117&amp;border_color=30363d&amp;title_color=3fb950&amp;text_color=c9d1d9&amp;icon_color=3fb950" alt="GitHub statistics for HARISH777-CR7: stars, commits, pull requests and issues" width="49%">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HARISH777-CR7&amp;layout=compact&amp;langs_count=6&amp;custom_title=top%20languages&amp;bg_color=0d1117&amp;border_color=30363d&amp;title_color=3fb950&amp;text_color=c9d1d9" alt="Most-used languages across HARISH777-CR7's public repositories" width="49%">
-</p>
 
 ## Contact
 
